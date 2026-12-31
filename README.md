@@ -14,6 +14,6 @@ Then check `./vendor/bin/typo3cms` and see the new commands.
 
 This extension was created by Benni Mack in 2022 for b13 GmbH, Stuttgart.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=sitemap-inspector) that help us
 deliver value in client projects. As part of the way we work, we focus on testing and best practices ensuring long-term
 performance, reliability, and results in all our code. 
